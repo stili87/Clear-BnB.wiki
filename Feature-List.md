@@ -21,6 +21,13 @@ Clear BnB, a rental hosting app is a website for users to rent out their propert
 * Logged in users can review a property. 
 * Logged in users can edit and delete their reviews.
 
+## 5. Bookings
+* Logged in users can make a booking for a rental property. 
+* Logged in users can view their bookings. 
+* Logged in users can edit a booking for a rental property. 
+* Logged in users can delete a booking for a rental property. 
+
+
 ## 5. Production README
 * Brief explanation of what the app is and does.
 * How to start the development environment. 
