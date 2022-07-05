@@ -9,5 +9,3 @@ Welcome to the Clear-BnB wiki!
 [API Routes](./api-routes)
 
 [Wire Frames](./wire-frames)
-
-[Score Card Link]
