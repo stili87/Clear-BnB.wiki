@@ -28,7 +28,7 @@ Clear BnB, a rental hosting app is a website for users to rent out their propert
 * Logged in users can delete a booking for a rental property. 
 
 
-## 5. Production README
+## 6. Production README
 * Brief explanation of what the app is and does.
 * How to start the development environment. 
 * Technologies used.
@@ -38,5 +38,5 @@ Clear BnB, a rental hosting app is a website for users to rent out their propert
 * Discussion of both challenges faced and the way the team solved them.
 * Code snippets to highlight the best code
 
-## 6. Bonus Features
+## 7. Bonus Features
 * Google Maps integration for each property and a property search. 
