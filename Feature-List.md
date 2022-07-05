@@ -36,7 +36,10 @@ Clear BnB, a rental hosting app is a website for users to rent out their propert
 * Link to Wiki Docs.
 * Discussion of two features that show off the team's technical abilities.
 * Discussion of both challenges faced and the way the team solved them.
-* Code snippets to highlight the best code
+* Code snippets to highlight the best code.
 
-## 7. Bonus Features
+## 7. Bonus Features - Integrated after all other features if time allows. 
 * Google Maps integration for each property and a property search. 
+* Likes.
+* Messaging with Property Owner. 
+* User/Host Profiles. 
